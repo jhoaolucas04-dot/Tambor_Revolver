@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-bs-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tambor Revolver | Loja de Vinil</title>
+    <link rel="icon" href="assets/brand/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" href="assets/brand/favicon.png">
+
+    <!-- Bootstrap 5 local: primeiro o framework, depois nosso CSS. -->
+    <link rel="stylesheet" href="vendor/bootstrap/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Cabeçalho original da loja -->
+    <header class="header" id="inicio">
+        <a href="#inicio" class="logo"><img src="assets/brand/logo.webp" alt="Tambor Revolver — Loja de discos" width="300" height="90"></a>
+        <nav aria-label="Navegação principal">
+            <a href="#inicio">Início</a>
+            <a href="#catalogo">Catálogo</a>
+            <button class="btn button-outline py-1 px-3" type="button" data-bs-toggle="offcanvas" data-bs-target="#carrinho" aria-controls="carrinho">Carrinho (<span id="cartCount">0</span>)</button>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Apresentação original da loja -->
+        <section class="hero">
+            <h1>O tempo passa. A música é como o tiro de um REVOLVER....</h1>
+            <p>Redescubra os álbuns que transformaram a história da música.</p>
+        </section>
+
+        <!-- O JavaScript insere os seis produtos nesta área. -->
+        <section id="catalogo" class="catalogo">
+            <h2>Discos essenciais</h2>
+            <p>Uma coleção de clássicos inesquecíveis.</p>
+            <p id="catalogo-status" role="status">Carregando álbuns...</p>
+            <div class="row g-3 mt-0" id="album-list"></div>
+            <noscript>Ative o JavaScript para visualizar o catálogo.</noscript>
+        </section>
+    </main>
+
+    <footer><p>Tambor Revolver &copy; 2026</p><small>Loja fictícia · Versão 1.2</small></footer>
+
+    <!-- Modelo de um card: não aparece até ser clonado pelo JavaScript. -->
+    <template id="album-template">
+        <div class="col-12 col-sm-6 col-lg-4">
+            <article class="card album-card h-100">
+                <img class="card-img-top album-cover" alt="" loading="lazy">
+                <div class="card-body d-flex flex-column">
+                    <span class="album-info"></span>
+                    <h3 class="card-title mt-2"></h3>
+                    <p class="album-artista"></p>
+                    <p class="card-text"></p>
+                    <div class="mt-auto pt-3">
+                        <p class="album-preco"></p>
+                        <div class="d-grid gap-2">
+                            <button type="button" class="btn button-outline conhecer-album"
+                                    aria-haspopup="dialog">
+                                Conhecer e ouvir
+                            </button>
+                            <button type="button" class="btn button comprar-album">
+                                Adicionar ao carrinho
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </template>
+
+    <!-- Um único modal para todos os álbuns. -->
+    <dialog class="album-dialog" id="albumModal" aria-labelledby="modalTitulo">
+        <div class="album-dialog-inner">
+            <div class="modal-content album-modal">
+                <div class="modal-header">
+                    <span class="eyebrow">DETALHES DO ÁLBUM</span>
+                    <button type="button" class="btn-close" data-fechar-album aria-label="Fechar"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row g-4 align-items-center">
+                        <div class="col-12 col-md-5">
+                            <img id="modalImagem" class="img-fluid modal-cover" alt="">
+                        </div>
+                        <div class="col-12 col-md-7">
+                            <span id="modalInfo" class="album-info"></span>
+                            <h2 id="modalTitulo"></h2>
+                            <p id="modalArtista"></p>
+                            <p id="modalPreco" class="album-preco"></p>
+                        </div>
+                    </div>
+                    <hr>
+                    <h3>Ouvir o álbum</h3>
+                    <p class="spotify-note">A reprodução depende do serviço e do navegador.</p>
+                    <div id="spotify-player" class="spotify-container"></div>
+                    <hr>
+                    <h3>Faixas</h3>
+                    <p id="faixasStatus" hidden>Consulte a lista de músicas no player do Spotify.</p>
+                    <ol id="modalFaixas" class="lista-faixas"></ol>
+                    <hr>
+                    <h3>História do álbum</h3>
+                    <p id="modalHistoria"></p>
+                    <p><strong>Produção:</strong> <span id="modalProducao"></span></p>
+                    <p><strong>Curiosidade:</strong> <span id="modalCuriosidade"></span></p>
+                    <details><summary>Fontes da pesquisa</summary><ul id="modalFontes"></ul></details>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn button-outline" data-fechar-album>Fechar</button>
+                    <button type="button" class="btn button" id="modalComprar">Adicionar ao carrinho</button>
+                </div>
+            </div>
+        </div>
+    </dialog>
+
+    <!-- Carrinho demonstrativo com persistência no navegador. -->
+    <aside class="offcanvas offcanvas-end" tabindex="-1" id="carrinho" aria-labelledby="cartTitle">
+        <div class="offcanvas-header"><h2 class="offcanvas-title" id="cartTitle">Carrinho</h2><button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Fechar"></button></div>
+        <div class="offcanvas-body d-flex flex-column"><div id="cartItems"></div><div class="mt-auto pt-4"><p class="d-flex justify-content-between"><strong>Total</strong><strong id="cartTotal" class="album-preco">R$ 0,00</strong></p><p class="small text-body-secondary">Compra simulada. Nenhum pagamento será solicitado.</p><button id="checkout" class="btn button w-100" type="button">Finalizar pedido demonstrativo</button><button id="clearCart" class="btn button-outline w-100 mt-2" type="button">Esvaziar sacola</button><p id="checkoutStatus" class="mt-3" role="status"></p></div></div>
+    </aside>
+    <div class="toast-container position-fixed bottom-0 end-0 p-3"><div class="toast" id="cartToast" role="status" aria-live="polite" aria-atomic="true"><div class="toast-header"><strong class="me-auto">Tambor Revolver</strong><button type="button" class="btn-close" data-bs-dismiss="toast" aria-label="Fechar"></button></div><div class="toast-body" id="toastText"></div></div></div>
+    <!-- Ordem importante: Bootstrap antes do nosso JavaScript. -->
+    <script src="vendor/bootstrap/bootstrap.bundle.min.js"></script>
+    <script src="js/spotify.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>

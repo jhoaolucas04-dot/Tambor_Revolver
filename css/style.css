@@ -1,0 +1,99 @@
+/* Tambor Revolver: Bootstrap 5 para o grid; CSS para a identidade visual. */
+:root {
+    --background: #171512;
+    --surface: #201d19;
+    --text: #f1e7d3;
+    --muted: #c1b7a6;
+    --accent: #d2a45e;
+    --border: #40392f;
+    --font-title: Georgia, 'Times New Roman', serif;
+    --font-body: Arial, sans-serif;
+    --page-width: 1080px;
+}
+[data-bs-theme="dark"] {
+    --bs-body-bg: var(--background);
+    --bs-body-color: var(--text);
+    --bs-secondary-color: var(--muted);
+    --bs-border-color: var(--border);
+    --bs-body-font-family: var(--font-body);
+}
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--background); color: var(--text); line-height: 1.5; }
+a { color: inherit; text-decoration: none; }
+button, a { -webkit-tap-highlight-color: transparent; }
+a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+/* Cabeçalho compacto e marca criada para a loja. */
+.header { max-width: var(--page-width); margin: auto; padding: 9px 24px; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px 22px; border-bottom: 1px solid var(--border); }
+.logo { display: block; max-width: 100%; }
+.logo img { display: block; width: clamp(200px, 24vw, 250px); max-width: 100%; height: auto; }
+.header nav { display: flex; gap: clamp(12px, 2vw, 24px); align-items: center; flex-wrap: wrap; }
+.header nav a { font-size: .9rem; color: var(--muted); }
+.header nav a:hover { color: var(--accent); }
+/* A frase original, sem ocupar uma tela inteira. */
+.hero { max-width: var(--page-width); margin: auto; padding: 15px 24px 10px; }
+.hero h1 { font-family: var(--font-title); font-size: clamp(18px, 2.2vw, 27px); line-height: 1.35; font-weight: normal; margin: 0 0 6px; overflow-wrap: anywhere; }
+.hero p { color: var(--muted); font-size: .92rem; margin: 0; }
+/* Vitrine: 1, 2 ou 3 colunas, organizadas pelo Bootstrap. */
+.catalogo { max-width: var(--page-width); margin: auto; padding: 8px 24px 40px; }
+.catalogo h2 { font-family: var(--font-title); font-size: clamp(25px, 3vw, 34px); margin: 0 0 4px; }
+.catalogo > p { color: var(--muted); font-size: .9rem; margin: 0 0 4px; }
+#catalogo-status.erro { color: #ffb5ad; }
+.album-card { --bs-card-bg: var(--surface); --bs-card-color: var(--text); --bs-card-border-color: var(--border); --bs-card-border-radius: 6px; min-width: 0; overflow: hidden; transition: border-color .2s; }
+.album-card:hover { border-color: var(--accent); }
+.album-cover, .modal-cover { display: block; width: 100%; aspect-ratio: 1; object-fit: contain; background: #100f0d; color: var(--muted); }
+.album-card .card-body { padding: 17px; min-width: 0; }
+.album-info { color: var(--accent); font-size: .73rem; font-weight: 600; }
+.album-card .card-title { font-family: var(--font-title); font-size: clamp(18px, 2vw, 22px); line-height: 1.25; margin-bottom: 4px; overflow-wrap: anywhere; }
+.album-artista { color: var(--muted); font-size: .88rem; margin-bottom: 10px; }
+.album-card .card-text { color: var(--muted); font-size: .85rem; line-height: 1.5; margin-bottom: 0; }
+.album-preco { color: var(--accent); font-size: 1.25rem; font-weight: 700; margin: 0 0 12px; }
+/* Os botões mantêm o comportamento e as classes do Bootstrap. */
+.button, .button-outline { --bs-btn-border-radius: 4px; --bs-btn-padding-y: .6rem; --bs-btn-padding-x: .8rem; --bs-btn-font-size: .88rem; --bs-btn-focus-shadow-rgb: 210,164,94; font-weight: 600; }
+.button { --bs-btn-color: #18130d; --bs-btn-bg: var(--accent); --bs-btn-border-color: var(--accent); --bs-btn-hover-color: #18130d; --bs-btn-hover-bg: #f1e7d3; --bs-btn-hover-border-color: #f1e7d3; --bs-btn-active-color: #18130d; --bs-btn-active-bg: #e5c189; --bs-btn-active-border-color: #e5c189; }
+.button-outline { --bs-btn-color: var(--accent); --bs-btn-border-color: var(--accent); --bs-btn-hover-color: #18130d; --bs-btn-hover-bg: var(--accent); --bs-btn-hover-border-color: var(--accent); --bs-btn-active-color: #18130d; --bs-btn-active-bg: var(--accent); --bs-btn-active-border-color: var(--accent); --bs-btn-disabled-color: var(--muted); --bs-btn-disabled-border-color: var(--border); }
+button[aria-pressed="true"] { background: var(--accent); color: #18130d; }
+footer { border-top: 1px solid var(--border); text-align: center; color: var(--muted); padding: 20px 16px; font-size: .85rem; }
+footer p { margin: 0; }
+footer small { font-size: .75rem; }
+/* Diálogo nativo: abertura independente do JavaScript do Bootstrap. */
+.album-dialog { color: var(--text); background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 0; width: min(720px, calc(100% - 20px)); max-width: none; max-height: calc(100% - 20px); margin: auto; overflow: hidden; }
+.album-dialog::backdrop { background: #000b; }
+.album-dialog .album-modal { display: flex; flex-direction: column; background: var(--surface); max-height: calc(100dvh - 22px); color: var(--text); border: none; }
+.album-dialog .modal-body { overflow-y: auto; min-height: 0; padding: 20px; }
+.album-dialog .modal-header, .album-dialog .modal-footer { flex-shrink: 0; padding: 12px 18px; border-color: var(--border); }
+.album-dialog .modal-header { border-bottom: 1px solid var(--border); }
+.album-dialog .modal-footer { border-top: 1px solid var(--border); gap: 8px; }
+.eyebrow { font-size: .72rem; letter-spacing: .06em; color: var(--accent); font-weight: 700; }
+.modal-cover { max-width: 210px; border: 1px solid var(--border); border-radius: 4px; }
+.album-modal h2 { font-family: var(--font-title); font-size: clamp(22px, 4vw, 29px); margin: 7px 0; overflow-wrap: anywhere; }
+.album-modal h3 { font-family: var(--font-title); font-size: 21px; margin-bottom: 10px; }
+.album-modal hr { border-color: var(--border); opacity: 1; margin: 20px 0; }
+#modalArtista, #modalHistoria, .spotify-note { color: var(--muted); }
+#modalHistoria { white-space: pre-line; }
+.spotify-note { font-size: .82rem; }
+.spotify-frame { display: block; width: 100%; max-width: 100%; border: 0; border-radius: 8px; }
+.spotify-link, .track-link, #modalFontes a { color: var(--accent); text-decoration: underline; font-size: .83rem; overflow-wrap: anywhere; }
+.lista-faixas { padding-left: 24px; }
+.lista-faixas li { padding: 9px 4px; border-bottom: 1px solid var(--border); overflow-wrap: anywhere; }
+.track-link { display: inline-block; margin-left: 10px; }
+/* Carrinho demonstrativo. */
+.offcanvas { --bs-offcanvas-bg: var(--background); --bs-offcanvas-color: var(--text); --bs-offcanvas-border-color: var(--border); --bs-offcanvas-width: min(390px, 100vw); }
+.offcanvas-title { font-family: var(--font-title); }
+.cart-item { padding: 14px 0; border-bottom: 1px solid var(--border); }
+#cartTotal { margin: 0; }
+.toast { --bs-toast-bg: var(--surface); --bs-toast-color: var(--text); --bs-toast-header-bg: var(--background); --bs-toast-header-color: var(--text); max-width: calc(100vw - 24px); }
+.toast-container { z-index: 1090; }
+/* Celular: margens menores, logo e menu sem transbordamento. */
+@media (max-width: 575.98px) {
+    .header { padding: 8px 16px; justify-content: center; }
+    .logo img { width: min(225px, 78vw); }
+    .header nav { width: 100%; justify-content: center; gap: 14px; }
+    .hero { padding: 12px 16px 8px; }
+    .catalogo { padding: 8px 16px 28px; }
+    .album-card .card-body { padding: 14px; }
+    .album-dialog .modal-body { padding: 12px; }
+    .album-dialog .modal-cover { max-width: 140px; }
+    .album-dialog .modal-footer { padding: 10px; flex-wrap: wrap; }
+    .album-dialog .modal-footer .button { flex: 1; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }

@@ -1,0 +1,191 @@
+[
+    {
+        "id": 1,
+        "titulo": "Sgt. Pepper's Lonely Hearts Club Band",
+        "artista": "The Beatles",
+        "ano": 1967,
+        "genero": "Rock psicodélico",
+        "preco": 189.9,
+        "imagem": "assets/images/sgtppr.jpg",
+        "descricao": "Um marco da experimentação musical que redefiniu os limites do rock.",
+        "historia": "Após abandonar as turnês em 1966, os Beatles passaram a explorar o estúdio como instrumento criativo. O disco de 1967 apresenta a ideia de uma banda fictícia e reúne arranjos orquestrais, música indiana e técnicas de gravação pouco comuns no pop da época. A Day in the Life encerra a obra com contrastes entre duas composições e uma expansão orquestral.",
+        "faixas": [
+            "Sgt. Pepper's Lonely Hearts Club Band",
+            "With a Little Help from My Friends",
+            "Lucy in the Sky with Diamonds",
+            "Getting Better",
+            "Fixing a Hole",
+            "She's Leaving Home",
+            "Being for the Benefit of Mr. Kite!",
+            "Within You Without You",
+            "When I'm Sixty-Four",
+            "Lovely Rita",
+            "Good Morning Good Morning",
+            "Sgt. Pepper's Lonely Hearts Club Band (Reprise)",
+            "A Day in the Life"
+        ],
+        "fontes": [
+            "https://music.apple.com/us/album/sgt-peppers-lonely-hearts-club-band/1441164604"
+        ],
+        "spotifyId": "6QaVfG1pHYl1z15ZxkvVDW",
+        "appleUrl": "https://music.apple.com/us/album/sgt-peppers-lonely-hearts-club-band/1441164604",
+        "producao": "George Martin",
+        "curiosidade": "Sgt. Pepper’s tornou o próprio formato do álbum parte central da experiência musical.",
+        "imagemOnline": "https://dominicwinter.blob.core.windows.net/stock/133428-0-medium.jpg?v=63708730028113"
+    },
+    {
+        "id": 2,
+        "titulo": "The Dark Side of the Moon",
+        "artista": "Pink Floyd",
+        "ano": 1973,
+        "genero": "Rock progressivo",
+        "preco": 199.9,
+        "imagem": "assets/images/thdarkside.jpg",
+        "descricao": "Uma viagem sonora sobre o tempo, a existência e a condição humana.",
+        "historia": "O Pink Floyd desenvolveu parte do material em apresentações antes de gravar o álbum. Lançado em 1973, o trabalho combina rock progressivo, sintetizadores, efeitos de fita e transições entre músicas para explorar a passagem do tempo, a pressão social e a fragilidade humana. Seu projeto sonoro favorece a escuta do disco como uma unidade.",
+        "faixas": [
+            "Speak to Me",
+            "Breathe (In the Air)",
+            "On the Run",
+            "Time",
+            "The Great Gig in the Sky",
+            "Money",
+            "Us and Them",
+            "Any Colour You Like",
+            "Brain Damage",
+            "Eclipse"
+        ],
+        "fontes": [
+            "https://music.apple.com/us/album/the-dark-side-of-the-moon-50th-anniversary-remastered/1665303755",
+            "https://www.pinkfloyd.com/albums/the-dark-side-of-the-moon/"
+        ],
+        "spotifyId": "1ipVQZ4voJtfJxCNlR8lg4",
+        "appleUrl": "https://music.apple.com/us/album/the-dark-side-of-the-moon-50th-anniversary-remastered/1665303755",
+        "producao": "Pink Floyd",
+        "curiosidade": "Os efeitos de relógios em Time e de dinheiro em Money transformam sons cotidianos em elementos musicais.",
+        "imagemOnline": "https://eu.rarevinyl.com/cdn/shop/products/pink-floyd-the-dark-side-of-the-moon-1st-vg-uk-vinyl-lp-album-record-shvl804-588694_1200x1172.jpg?v=1705350332"
+    },
+    {
+        "id": 3,
+        "titulo": "The Doors",
+        "artista": "The Doors",
+        "ano": 1967,
+        "genero": "Rock psicodélico",
+        "preco": 159.9,
+        "imagem": "assets/images/thdoors.jpg",
+        "descricao": "Uma combinação de poesia, blues e psicodelia que marcou uma geração.",
+        "historia": "O primeiro álbum do grupo de Los Angeles chegou em 1967, unindo a poesia de Jim Morrison aos teclados de Ray Manzarek, à guitarra de Robby Krieger e à bateria de John Densmore. A mistura de blues, psicodelia e interpretações dramáticas ajudou a construir uma linguagem própria. Light My Fire ampliou o alcance da banda, enquanto The End revelou sua vertente mais experimental.",
+        "faixas": [
+            "Break On Through (To the Other Side)",
+            "Soul Kitchen",
+            "The Crystal Ship",
+            "Twentieth Century Fox",
+            "Alabama Song (Whisky Bar)",
+            "Light My Fire",
+            "Back Door Man",
+            "I Looked at You",
+            "End of the Night",
+            "Take It as It Comes",
+            "The End"
+        ],
+        "fontes": [
+            "https://music.apple.com/us/album/the-doors/1622368510"
+        ],
+        "spotifyId": "1jWmEhn3ggaL6isoyLfwBn",
+        "appleUrl": "https://music.apple.com/us/album/the-doors/1622368510",
+        "producao": "Paul A. Rothchild",
+        "curiosidade": "Alabama Song adapta uma composição de Bertolt Brecht e Kurt Weill.",
+        "imagemOnline": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/97/e2/ce/97e2ce16-02e1-54f6-3896-dcc55249ff7d/603497838738.jpg/1200x630bb.jpg"
+    },
+    {
+        "id": 4,
+        "titulo": "Machine Head",
+        "artista": "Deep Purple",
+        "ano": 1972,
+        "genero": "Hard rock",
+        "preco": 169.9,
+        "imagem": "assets/images/deeppurple.jpg",
+        "descricao": "Riffs inesquecíveis e performances que ajudaram a consolidar o hard rock.",
+        "historia": "Em dezembro de 1971, o Deep Purple foi a Montreux, na Suíça, para gravar um novo disco. Um incêndio no cassino alterou os planos da banda, que precisou reorganizar as sessões. O episódio inspirou Smoke on the Water. Lançado em 1972, Machine Head consolidou o encontro entre riffs de guitarra, órgão e uma seção rítmica poderosa.",
+        "faixas": [
+            "Highway Star",
+            "Maybe I’m a Leo",
+            "Pictures of Home",
+            "Never Before",
+            "Smoke on the Water",
+            "Lazy",
+            "Space Truckin’"
+        ],
+        "fontes": [
+            "https://music.apple.com/us/album/machine-head/1099334597",
+            "https://www.rhino.com/article/march-1972-deep-purple-release-machine-head"
+        ],
+        "spotifyId": "32NQ56VZDTXSH3SMv4XSGN",
+        "appleUrl": "https://music.apple.com/us/album/machine-head/1099334597",
+        "producao": "Deep Purple",
+        "curiosidade": "A banda utilizou o estúdio móvel dos Rolling Stones durante as gravações.",
+        "imagemOnline": "https://dm3v96wjcnps9.cloudfront.net/icpn/603497940790/603497940790-cover-zoom.jpg"
+    },
+    {
+        "id": 5,
+        "titulo": "A Night at the Opera",
+        "artista": "Queen",
+        "ano": 1975,
+        "genero": "Rock e art rock",
+        "preco": 179.9,
+        "imagem": "assets/images/queennig.jpg",
+        "descricao": "Uma obra ambiciosa que combina teatralidade, harmonias vocais e rock.",
+        "historia": "Em 1975, o Queen reuniu diferentes estilos em um álbum que vai do hard rock à música de salão e às harmonias corais. Bohemian Rhapsody é a síntese dessa ambição: alterna balada, seção operística e rock pesado. A diversidade de composições dos quatro integrantes torna a sequência do disco uma experiência de contrastes.",
+        "faixas": [
+            "Death on Two Legs (Dedicated to…)",
+            "Lazing on a Sunday Afternoon",
+            "I’m in Love with My Car",
+            "You’re My Best Friend",
+            "’39",
+            "Sweet Lady",
+            "Seaside Rendezvous",
+            "The Prophet’s Song",
+            "Love of My Life",
+            "Good Company",
+            "Bohemian Rhapsody",
+            "God Save the Queen"
+        ],
+        "fontes": [
+            "https://music.apple.com/us/album/a-night-at-the-opera/6781023399"
+        ],
+        "spotifyId": "1GbtB4zTqAsyfZEsm1RZfx",
+        "appleUrl": "https://music.apple.com/us/album/a-night-at-the-opera/6781023399",
+        "producao": "Queen e Roy Thomas Baker",
+        "curiosidade": "O título faz referência ao filme homônimo dos irmãos Marx.",
+        "imagemOnline": "https://i.scdn.co/image/ab67616d0000b2737110a2b3dc32dc1224b7670f"
+    },
+    {
+        "id": 6,
+        "titulo": "Led Zeppelin IV",
+        "artista": "Led Zeppelin",
+        "ano": 1971,
+        "genero": "Hard rock",
+        "preco": 189.9,
+        "imagem": "assets/images/ledzeppelin.jpg",
+        "descricao": "Uma jornada entre o blues, o folk e a potência do rock clássico.",
+        "historia": "Lançado em 1971 sem um título convencional na capa, o quarto disco do Led Zeppelin aproxima o peso do blues elétrico da delicadeza do folk. Black Dog e Rock and Roll apresentam o lado mais enérgico do grupo, enquanto The Battle of Evermore e Stairway to Heaven ampliam sua linguagem acústica. O álbum tornou-se um dos trabalhos mais conhecidos da banda.",
+        "faixas": [
+            "Black Dog",
+            "Rock and Roll",
+            "The Battle of Evermore",
+            "Stairway to Heaven",
+            "Misty Mountain Hop",
+            "Four Sticks",
+            "Going to California",
+            "When the Levee Breaks"
+        ],
+        "fontes": [
+            "https://music.apple.com/us/album/led-zeppelin-iv-remastered/580708175"
+        ],
+        "spotifyId": "4Ib1gx1Yb4kvmcc7eZH0Mi",
+        "appleUrl": "https://music.apple.com/us/album/led-zeppelin-iv-remastered/580708175",
+        "producao": "Jimmy Page",
+        "curiosidade": "Os quatro símbolos associados aos integrantes ajudaram a identificar o disco, também conhecido como Four Symbols.",
+        "imagemOnline": "https://i.ebayimg.com/00/s/MTU5OFgxNjAw/z/89cAAOSwp6VnY043/%24_57.JPG?set_id=880000500F"
+    }
+]
